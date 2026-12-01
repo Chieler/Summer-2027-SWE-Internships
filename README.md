@@ -1,14 +1,17 @@
 # 2027 SWE / Software-Adjacent Internships
 
-_**Pulled:** 2026-12-01 03:32 UTC  —  2828 matching roles found this run._
+_**Pulled:** 2026-12-01 03:51 UTC  —  2831 matching roles found this run._
 
 **[Open live LinkedIn search](https://www.linkedin.com/jobs/search/?keywords=software%20engineer%20intern%202027&f_E=1&f_JT=I)** (LinkedIn can't be scraped reliably from CI, so this is a one-tap live link instead.)
 
-## Simplify/pittcsc (1564)
+## Simplify/pittcsc (1567)
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
 | Uber Freight | Software Engineer Intern - Summer 2027 | 2026-12-01 | — | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) |
+| Meta | Research Scientist Intern - Multimodal Agentic Post-Training | 2026-12-01 | — | [Apply](https://www.metacareers.com/jobs/4748097332169551) |
+| Snorkel AI | Research Intern - Open Benchmarks Red Team | 2026-12-01 | — | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) |
+| Snorkel AI | Research Internship - Human AI Systems | 2026-12-01 | — | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) |
 | Travelers | Data Science Leadership Development Program Intern | 2026-11-30 | — | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) |
 | Nucor | Software Engineer Intern | 2026-11-30 | — | [Apply](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) |
 | Dymon Asia Capital | Quantitative Research Intern - Systematic Futures | 2026-11-30 | — | [Apply](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201) |
@@ -1582,15 +1585,16 @@ _**Pulled:** 2026-12-01 03:32 UTC  —  2828 matching roles found this run._
 | Sierra | Research Intern | 2026-10-31 | — | [Apply](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
 | Mercor | Research Engineer Intern - Environments, Data and Post-Training | 2026-10-27 | — | [Apply](https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca) |
 
-## 🏆 Most Influential Tech Companies — 2027 Internships (701)
+## 🏆 Most Influential Tech Companies — 2027 Internships (702)
 
 _Open roles at companies on our curated **Most Influential Tech Companies** list (TIME100 Most Influential Companies 2025 — tech subset — plus the largest tech companies by market cap; see [`TOP_COMPANIES.md`](TOP_COMPANIES.md)). These roles also appear in the per-source lists below._
 
-_701 role(s) across 80 influential companies._
+_702 role(s) across 80 influential companies._
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
 | Uber Freight | Software Engineer Intern - Summer 2027 | 2026-12-01 | — | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) |
+| Meta | Research Scientist Intern - Multimodal Agentic Post-Training | 2026-12-01 | — | [Apply](https://www.metacareers.com/jobs/4748097332169551) |
 | Cisco | Data Engineer I Intern | 2026-11-30 | — | [Apply](https://go.vansh.nyc/1Mm) |
 | Anduril | Business Systems Engineer Intern, AES | 2026-11-30 | — | [Apply](https://go.vansh.nyc/1Mt) |
 | Datadog | Research Science Intern | 2026-11-30 | — | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
