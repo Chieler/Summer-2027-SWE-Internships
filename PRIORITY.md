@@ -1,9 +1,12 @@
 # 🔥 Priority — Fresh Summer 2027 Roles
 
-_**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
+_**Pulled:** 2026-12-04 06:37 UTC  —  409 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
+| Tesla | Software Engineer Intern - Robotaxi | 2026-12-04 | — | [Apply](https://www.tesla.com/careers/search/job/291830) |
+| Keysight Technologies | Machine Learning Engineer Intern | 2026-12-04 | — | [Apply](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us) |
+| Veolia | Manufacturing Software Engineer Intern | 2026-12-04 | — | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229) |
 | Celestica | Development Engineer Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1PB) |
 | Space Dynamics Laboratory | Applied Scientific AI and Machine Learning Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1Ro) |
 | Podium Automation | Software Engineer Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1Rp) |
@@ -165,7 +168,6 @@ _**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 202
 | Ralliant | Software Architecture Intern | 2026-12-01 | — | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) |
 | Ralliant | Marketing Analyst Intern | 2026-12-01 | — | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | S&P Global | Summer Intern - Index Design | 2026-12-01 | — | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
-| Leidos | Aviation Software Engineer Intern | 2026-12-01 | — | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1) |
 | Anduril | Optical Engineer Intern | 2026-12-01 | — | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | Podium | Product Intern | 2026-12-01 | — | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
 | Vertiv | Software Engineering Placement Student Intern | 2026-12-01 | — | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865) |
@@ -248,9 +250,9 @@ _**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 202
 | Roche | Computational Science Intern | 2026-11-30 | — | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266) |
 | RaceTrac | Software Developer Intern | 2026-11-30 | — | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | Ralliant | Software Engineering Intern (Summer 2027) | 2026-11-30 | — | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) |
+| Bosch | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | 2026-11-30 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164346496) |
 | Bosch | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | 2026-11-30 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) |
 | Bosch | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | 2026-11-30 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259) |
-| Bosch | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | 2026-11-30 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164346496) |
 | Micron Technology | Product Development AI Intern | 2026-11-29 | — | [Apply](https://go.vansh.nyc/1Ma) |
 | Citi | Markets Analyst Intern, Quantitative Analysis | 2026-11-28 | — | [Apply](https://go.vansh.nyc/1LL) |
 | Amazon | Associate Delivery Consultant Intern, AIML, AWS Professional Services | 2026-11-28 | — | [Apply](https://go.vansh.nyc/1M0) |
@@ -307,7 +309,6 @@ _**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 202
 | Genentech | Clinical Pharmacology Intern | 2026-11-25 | — | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129678) |
 | Elevance Health | Clinical Analytics Intern | 2026-11-25 | — | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775) |
 | Coinbase | Security Engineer Intern | 2026-11-25 | — | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
-| Lightmatter | Firmware Intern – Summer 2027 | 2026-11-25 | — | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008) |
 | Cantor Fitzgerald | BGC’s 2027 US Technology Summer Internship – Infrastructure | 2026-11-25 | — | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631) |
 | Cantor Fitzgerald | Cantor 2027 Technology Infrastructure & Automation Internship | 2026-11-25 | — | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250648) |
 | SharkNinja | Firmware Engineering Intern, Advanced Development | 2026-11-24 | — | [Apply](https://go.vansh.nyc/1HJ) |
@@ -352,7 +353,6 @@ _**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 202
 | Camping World | AI Intern | 2026-11-24 | — | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) |
 | Carpenter Technology | Business Continuity Data Analyst & Reporting Intern | 2026-11-24 | — | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047) |
 | Draper | Simulation Engineer Intern | 2026-11-24 | — | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
-| Veolia | Manufacturing Software Engineer Intern | 2026-11-24 | — | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969) |
 | MITRE | Generative and Agentic AI Intern | 2026-11-23 | — | [Apply](https://go.vansh.nyc/1GB) |
 | MITRE | Cybersecurity and Information Security Intern | 2026-11-23 | — | [Apply](https://go.vansh.nyc/1GC) |
 | Zebra Technologies | WWAN Cellular Engineer Intern | 2026-11-23 | — | [Apply](https://go.vansh.nyc/1GV) |
@@ -413,7 +413,6 @@ _**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 202
 | Fabri | DevOps, IT & Cybersecurity Intern | 2026-11-21 | — | [Apply](https://go.vansh.nyc/1Gk) |
 | Acuity Insurance | Software Engineer Intern | 2026-11-21 | — | [Apply](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) |
 | Lucid Motors | ADAS Platform Tools Intern | 2026-11-21 | — | [Apply](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| Neros Technologies | Firmware/Embedded Software Engineer Intern - Summer 2027 | 2026-11-21 | — | [Apply](https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007) |
 
 ---
 _Auto-generated. Window: 14 days (edit `PRIORITY_DAYS` in `search.py`). See `README.md` for everything._
