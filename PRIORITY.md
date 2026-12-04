@@ -1,10 +1,14 @@
 # 🔥 Priority — Fresh Summer 2027 Roles
 
-_**Pulled:** 2026-12-04 18:53 UTC  —  414 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
+_**Pulled:** 2026-12-04 21:22 UTC  —  416 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
 | I 3 Corps | Software Engineering Intern | 2026-12-04 | — | [Apply](https://go.vansh.nyc/1Sg) |
+| Integration Innovation (i3) | Software Engineering Intern | 2026-12-04 | — | [Apply](https://go.vansh.nyc/1Si) |
+| Visa | Associate Cybersecurity Engineer Intern | 2026-12-04 | — | [Apply](https://go.vansh.nyc/1Sj) |
+| Arkansas Blue Cross | Data Engineer Intern | 2026-12-04 | — | [Apply](https://go.vansh.nyc/1Sk) |
+| Arkansas Blue Cross | Data Integration Developer Intern | 2026-12-04 | — | [Apply](https://go.vansh.nyc/1Sl) |
 | Tesla | Software Engineer Intern - Robotaxi | 2026-12-04 | — | [Apply](https://www.tesla.com/careers/search/job/291830) |
 | Keysight Technologies | Machine Learning Engineer Intern | 2026-12-04 | — | [Apply](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us) |
 | Synopsys | Software Engineering Intern - Year in Industry | 2026-12-04 | — | [Apply](https://synopsys.avature.net/careers/JobDetail/19805) |
@@ -54,7 +58,6 @@ _**Pulled:** 2026-12-04 18:53 UTC  —  414 role(s) explicitly tagged Summer 202
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | 2026-12-03 | — | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Starkey | Systems Engineering Intern – Data Analytics | 2026-12-03 | — | [Apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
 | General Dynamics Information Technology | Technical Writer / Data Analytics Analyst Intern | 2026-12-03 | — | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
-| Arkansas Blue Cross | Data Engineer Intern | 2026-12-03 | — | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
 | Cambridge Associates | Data Science & AI Engineer Intern | 2026-12-03 | — | [Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
 | Schneider Electric | Product & Marketing Intern | 2026-12-03 | — | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | Sonatype | Software Engineer Intern | 2026-12-03 | — | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) |
@@ -115,7 +118,6 @@ _**Pulled:** 2026-12-04 18:53 UTC  —  414 role(s) explicitly tagged Summer 202
 | Atlassian | Financial Data Analyst Intern | 2026-12-02 | — | [Apply](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) |
 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | 2026-12-02 | — | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | Staples | Print & Marketing Services Intern | 2026-12-02 | — | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
-| Arkansas Blue Cross | Data Integration Developer Intern | 2026-12-02 | — | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
 | T-Mobile | Software Engineer Intern | 2026-12-02 | — | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981) |
 | T-Mobile | Software Engineering Intern | 2026-12-02 | — | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974) |
 | Tapestry | Data Analyst Intern | 2026-12-02 | — | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
