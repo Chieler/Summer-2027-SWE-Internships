@@ -1,6 +1,6 @@
 # 🔥 Priority — Fresh Summer 2027 Roles
 
-_**Pulled:** 2026-12-04 00:14 UTC  —  405 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
+_**Pulled:** 2026-12-04 02:27 UTC  —  410 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ _**Pulled:** 2026-12-04 00:14 UTC  —  405 role(s) explicitly tagged Summer 202
 | Solidigm | AI Software Engineer Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1Rr) |
 | Vertiv | Software Engineering Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1RE) |
 | Zebra Technologies | Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1RQ) |
+| Synopsys | Research and Development Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1S0) |
+| Pacific Defense | Software Engineering Intern | 2026-12-03 | — | [Apply](https://go.vansh.nyc/1S1) |
 | Analog Devices | Design Evaluation Engineer Intern - Summer 2027 | 2026-12-03 | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | 2026-12-03 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 | GoFundMe | Software Engineer Intern | 2026-12-03 | — | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
@@ -45,6 +47,9 @@ _**Pulled:** 2026-12-04 00:14 UTC  —  405 role(s) explicitly tagged Summer 202
 | Schneider Electric | Product & Marketing Intern | 2026-12-03 | — | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | Sonatype | Software Engineer Intern | 2026-12-03 | — | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) |
 | Motorola Solutions | Data Scientist Intern | 2026-12-03 | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
+| The Andersons | Application Development Intern - Information Services | 2026-12-03 | — | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469) |
+| The Andersons | Data Analytics Intern - Information Services | 2026-12-03 | — | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474) |
+| The Andersons | AI Development Intern - Information Services | 2026-12-03 | — | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) |
 | Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 | 2026-12-03 | — | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
 | Samsung Semiconductor | AI Storage Systems Engineering Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Oz) |
 | Calpion/Plutus Health | AI Engineering Intern, Python & Agentic AI | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1OS) |
