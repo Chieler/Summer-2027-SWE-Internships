@@ -1,13 +1,14 @@
 # 2027 SWE / Software-Adjacent Internships
 
-_**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
+_**Pulled:** 2026-12-14 04:08 UTC  —  2489 matching roles found this run._
 
 **[Open live LinkedIn search](https://www.linkedin.com/jobs/search/?keywords=software%20engineer%20intern%202027&f_E=1&f_JT=I)** (LinkedIn can't be scraped reliably from CI, so this is a one-tap live link instead.)
 
-## Simplify/pittcsc (1493)
+## Simplify/pittcsc (1462)
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
+| Pfizer | Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics | 2026-12-14 | — | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192) |
 | Pinterest | Product Manager Intern | 2026-12-12 | — | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
 | Tiffany & Co. | Digital Product Analytics Intern | 2026-12-12 | — | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) |
 | Tiffany & Co. | MBA Internship - Global Pricing & Product Reporting Analytics | 2026-12-12 | — | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) |
@@ -96,7 +97,6 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | Microsoft | Research Intern - Quantum Error Correction | 2026-12-10 | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
 | Standard Aero | Data Analyst Intern | 2026-12-10 | — | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
 | UntilLabs | Robotics & Software Intern | 2026-12-10 | — | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
-| Northrop Grumman | Hardware Electronics Engineering Intern | 2026-12-10 | — | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
 | Nokia | Quantum Information Research Intern | 2026-12-10 | — | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | KLA | Edge AI / Smart Sensors Intern | 2026-12-10 | — | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | Johnson Controls | Software Engineer Intern | 2026-12-10 | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
@@ -181,7 +181,6 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | American University | OMA Program Assistant Intern - Data - Student | 2026-12-09 | — | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | 2026-12-09 | — | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) |
 | General Motors | Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | 2026-12-09 | — | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575) |
-| Persona AI | Data Collection Engineer Intern | 2026-12-09 | — | [Apply](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) |
 | Persona AI | Reinforcement Learning Engineer Intern | 2026-12-09 | — | [Apply](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true) |
 | Persona AI | Perception Engineer Intern | 2026-12-09 | — | [Apply](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) |
 | Microchip Technology | Student Engineering Intern | 2026-12-09 | — | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26) |
@@ -243,6 +242,7 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | Thorlabs | Graduate Software Engineering Scholarship Programme Intern | 2026-12-08 | — | [Apply](https://apply.workable.com/thorlabs/j/B8F04DB426/apply) |
 | Validus Risk Management | Macro Strategies Intern Co-op | 2026-12-08 | — | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) |
 | National Life | Data Science Intern - Summer 2027 | 2026-12-08 | — | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
+| Banner Engineering | Electrical Engineer Intern | 2026-12-08 | — | [Apply](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) |
 | Kroll Bond Rating Agency | Quantitative Modeling Intern | 2026-12-08 | — | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
 | Innovative Defense Technologies | AI Software Engineer Intern | 2026-12-08 | — | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
 | Madison International Realty | Business Analytics Intern | 2026-12-08 | — | [Apply](https://madisonint.bamboohr.com/careers/21/) |
@@ -311,6 +311,7 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | State of North Carolina | Geographic Information System Technician Intern | 2026-12-07 | — | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
 | State of North Carolina | Economic Research Intern | 2026-12-07 | — | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
 | Robert Bosch Venture Capital | AI for Embedded System Intern | 2026-12-07 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
+| Robert Bosch Venture Capital | Scalable Firmware Update Systems Intern | 2026-12-07 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165827644) |
 | Intuitive Surgical | Computer Vision Engineer Intern | 2026-12-07 | — | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379) |
 | GM Financial | Robotic Process Automation Intern | 2026-12-07 | — | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | Firefly Aerospace | Electrical Engineer Intern | 2026-12-07 | — | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) |
@@ -908,7 +909,6 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | First PREMIER Bank | Analytics Intern | 2026-11-20 | — | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) |
 | Rolls-Royce | FPGA Engineer Intern | 2026-11-20 | — | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Glasgow/FPGA-Summer-Internship---Glasgow--UK_JR6163435) |
 | Walmart | MBA Product Manager Intern - MBA | 2026-11-20 | — | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) |
-| Thomson Reuters | Research Intern - Multiple Teams | 2026-11-20 | — | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375) |
 | Littelfuse | R&D Engineering Intern | 2026-11-20 | — | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
 | First Bank & Trust | Data Analyst Intern | 2026-11-20 | — | [Apply](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/Data-Analyst-Intern_R-100864) |
 | Draper | Operational Analysis Intern - Summer 2027 | 2026-11-20 | — | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182) |
@@ -1246,6 +1246,7 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | Vizient | Spend Management Insights Intern | 2026-11-10 | — | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Spend-Management-Insights_36212R) |
 | Samsung | 5G Network Intelligence and Automation Intern | 2026-11-10 | — | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-Network-Intelligence-and-Automation-Intern_R121959) |
 | Shield AI | Software Engineer Intern | 2026-11-10 | — | [Apply](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application?embed=true) |
+| WEP Clinical | IT Intern: AI & Transformation | 2026-11-10 | — | [Apply](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply) |
 | Skyworks | Product Test Engineer Intern | 2026-11-10 | — | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors) |
 | Wayve | Research Scientist Intern - GAIA World Models | 2026-11-10 | — | [Apply](https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true) |
 | TikTok | Research Engineer Intern | 2026-11-09 | — | [Apply](https://lifeattiktok.com/search/7704986879082907909) |
@@ -1265,6 +1266,7 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | Aspect Capital | Research Intern | 2026-11-09 | — | [Apply](https://aspectcapital-94a5ce.careers.hibob.com/jobs/4e8b6e36-a8e5-490d-ae8a-622f68c389f9) |
 | Johns Hopkins Applied Physics Laboratory | Artificial Intelligence Intern - Information Fusion | 2026-11-09 | — | [Apply](https://careers.jhuapl.edu/jobs/60673?icims=1&lang=en-us) |
 | Ryan | Application Development Intern - Application Development | 2026-11-09 | — | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Burlington/Summer-2027-Intern--Application-Development_R0020810-1) |
+| Persona AI | Humanoid Robotics Software Intern | 2026-11-09 | — | [Apply](https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb/application?embed=true) |
 | Analog Devices | Machine Learning for Computational Sensing Research Intern | 2026-11-09 | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371) |
 | Analog Devices | Advanced Algorithms Research Intern - Grid Applications | 2026-11-09 | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506) |
 | Voya Financial | Summer Student Intern - Mortgage Derivatives | 2026-11-09 | — | [Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Mortgage-Derivatives_JR0033396) |
@@ -1358,7 +1360,6 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | General Dynamics Mission Systems | Engineer Intern - Infrastructure Hardware/Network | 2026-11-05 | — | [Apply](https://careers-gdms.icims.com/jobs/75025/job?mobile=true&needsRedirect=false) |
 | Peraton | Cyber Research Intern | 2026-11-05 | — | [Apply](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) |
 | Qualcomm | Driver and Tools Developer Intern - Telemetry Firmware | 2026-11-05 | — | [Apply](https://qualcomm.eightfold.ai/careers/job/446721989047) |
-| Cintas | IT Intern – Engineer - Customer Channels | 2026-11-05 | — | [Apply](https://careers.cintas.com/job/Mason-IT-Intern-Engineer-Customer-Channels-OH-45040/1448146400/?ats=successfactors) |
 | Vizient | Product Operations Intern | 2026-11-05 | — | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R) |
 | Vizient | Product Operations Internship - Metrics & Reporting | 2026-11-05 | — | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1) |
 | DwyerOmega | Sensors Engineer Intern | 2026-11-05 | — | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640964) |
@@ -1456,38 +1457,6 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | TRG | Full Stack Application Developer Intern | 2026-11-01 | — | [Apply](https://secure7.saashr.com/ta/6203759.careers?ShowJob=638057422&lang=en-US) |
 | Meta | Research Scientist Intern - Video Recsys | 2026-10-31 | — | [Apply](https://www.metacareers.com/jobs/1553890293163197) |
 | Sierra | Applied Research Intern | 2026-10-31 | — | [Apply](https://jobs.ashbyhq.com/sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application?embed=true) |
-| Apple | Swift Runtime Engineer Intern - Swift Runtimes | 2026-10-30 | — | [Apply](https://jobs.apple.com/en-us/details/200692438) |
-| Stratolaunch | Manufacturing Systems & Data Intern - Systems | 2026-10-30 | — | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
-| GE Vernova | Software Engineer Intern | 2026-10-30 | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Software-Engineering-Intern_R5057006-2) |
-| Nissan | Purchasing Transformation Intern | 2026-10-30 | — | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282) |
-| Nissan | Procurement Transformation Intern | 2026-10-30 | — | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Procurement-Transformation---Summer-2027---Franklin--TN_R00214279) |
-| GlobalFoundries | Device Engineering Intern - Silicon Photonics | 2026-10-30 | — | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263) |
-| Meta | Research Scientist Intern - Photorealistic Telepresence | 2026-10-30 | — | [Apply](https://www.metacareers.com/jobs/1358944629494375) |
-| Amazon | Software Engineer Intern - Machine Learning/Automated Reasoning | 2026-10-30 | — | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) |
-| Snowflake | Product Management Intern | 2026-10-30 | — | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true) |
-| Symbotic | Customer Success Intern | 2026-10-30 | — | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
-| Meta | Research Scientist Intern - Photorealistic Telepresence - PhD | 2026-10-30 | — | [Apply](https://www.metacareers.com/jobs/957720287051540) |
-| HP Inc. | Product Management Intern | 2026-10-30 | — | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358) |
-| Fussball Club Cincinnati LLC (“FC Cincinnati”) | First Team Sports Science Intern | 2026-10-30 | — | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8107647003) |
-| Toyota Research Institute | Accelerated Science Intern - Representation Learning for Molecules and Materials | 2026-10-30 | — | [Apply](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply) |
-| Toyota Research Institute | Machine Learning/Agentic AI Intern | 2026-10-30 | — | [Apply](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply) |
-| Microsoft | Research Intern - Office of Applied Research | 2026-10-30 | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557051409) |
-| Molina Healthcare | Quality Improvement Intern | 2026-10-30 | — | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141) |
-| Waymo | Research Scientist Intern | 2026-10-30 | — | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8337719) |
-| ByteDance | Research Scientist Intern - Video and Edge - Multimedia Lab | 2026-10-30 | — | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
-| Stripe | Machine Learning Engineer Intern | 2026-10-30 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
-| Stripe | PhD Machine Learning Engineer Intern | 2026-10-30 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
-| Strada Education Foundation | Clear Outcomes and Data Science Intern | 2026-10-30 | — | [Apply](https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b/apply) |
-| Signify | Product Manager Intern | 2026-10-30 | — | [Apply](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Aurora/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366897) |
-| Keysight Technologies | Quality Engineer Intern | 2026-10-30 | — | [Apply](https://jobs.keysight.com/jobs/54736?icims=1) |
-| Teamworks | Product Management MBA Intern | 2026-10-30 | — | [Apply](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06/application?embed=true) |
-| Divergent Technologies | Business Intelligence Intern | 2026-10-30 | — | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
-| Molina Healthcare | Electronic Data Interchange Intern | 2026-10-30 | — | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156) |
-| Carnegie Mellon University | Agentic Development Intern | 2026-10-30 | — | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Agentic-Development-Intern_2025292-1) |
-| Carnegie Mellon University | Enabling Mission Capability at Scale Intern | 2026-10-30 | — | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
-| Astera | Robotics Systems Intern - Wheeled Platforms & Lifting Systems | 2026-10-30 | — | [Apply](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8/application?embed=true) |
-| Stripe | Master's Machine Learning Engineer, Intern | 2026-10-30 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
-| Cmu | Full-Stack Software Development Intern | 2026-10-30 | — | [Apply](https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2) |
 | Lunar Outpost | Ground Software Engineer Intern - Summer 2027 | 2026-09-15 | — | [Apply](https://lunaroutpost.bamboohr.com/careers/398/) |
 | SemiAnalysis | Research Analyst Intern, AI Infrastructure & Economics | 2026-09-09 | — | [Apply](https://jobs.dover.com/semianalysis/55d10dcf-6579-495e-bc33-9c7fdafa6149) |
 | EazyApp Tech Pvt Ltd (RentOk) | Fullstack Intern | 2026-07-27 | — | [Apply](https://jobs.dover.com/rentok-0ef01d90/90c70836-a111-4feb-9a8a-7cd1ec0afedf) |
@@ -1509,11 +1478,11 @@ _**Pulled:** 2026-12-13 05:02 UTC  —  2550 matching roles found this run._
 | Eight Sleep | New Grad - Engineering (internship) | 2026-11-25 | — | [Apply](https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a) |
 | Sierra | Research Intern | 2026-10-31 | — | [Apply](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081) |
 
-## 🏆 Most Influential Tech Companies — 2027 Internships (582)
+## 🏆 Most Influential Tech Companies — 2027 Internships (562)
 
 _Open roles at companies on our curated **Most Influential Tech Companies** list (TIME100 Most Influential Companies 2025 — tech subset — plus the largest tech companies by market cap; see [`TOP_COMPANIES.md`](TOP_COMPANIES.md)). These roles also appear in the per-source lists below._
 
-_582 role(s) across 74 influential companies._
+_562 role(s) across 70 influential companies._
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
@@ -1534,7 +1503,6 @@ _582 role(s) across 74 influential companies._
 | Microsoft | Research Intern - OneDrive - SharePoint | 2026-12-11 | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557136624) |
 | Amazon | Applied Scientist Intern | 2026-12-10 | — | [Apply](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
 | Microsoft | Research Intern - Quantum Error Correction | 2026-12-10 | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
-| Northrop Grumman | Hardware Electronics Engineering Intern | 2026-12-10 | — | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
 | Samsung Research America | Software Engineer Intern - Knox Security | 2026-12-10 | — | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) |
 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | 2026-12-10 | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
 | Rivian | Data Analytics Intern | 2026-12-10 | — | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
@@ -2059,25 +2027,6 @@ _582 role(s) across 74 influential companies._
 | NVIDIA | Autonomous Vehicles and Robotics Intern | 2026-10-31 | — | [Apply](https://go.vansh.nyc/12h) |
 | NVIDIA | Developer and Performance Technology Intern | 2026-10-31 | — | [Apply](https://go.vansh.nyc/12i) |
 | Meta | Research Scientist Intern - Video Recsys | 2026-10-31 | — | [Apply](https://www.metacareers.com/jobs/1553890293163197) |
-| NVIDIA | AI Systems Software Engineering Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10o) |
-| Amazon | Software Development Engineer Intern, Machine Learning/Automated Reasoning | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10y) |
-| Salesforce | AI Labs Intern, Emerging Talent | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10J) |
-| Qualcomm | Camera Systems Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/11v) |
-| Nintendo | Software Engineer Intern, Graphics | 2026-10-30 | — | [Apply](https://go.vansh.nyc/121) |
-| Nintendo | Software Engineer Intern, Performance Tools | 2026-10-30 | — | [Apply](https://go.vansh.nyc/12q) |
-| Apple | Swift Runtime Engineer Intern - Swift Runtimes | 2026-10-30 | — | [Apply](https://jobs.apple.com/en-us/details/200692438) |
-| Meta | Research Scientist Intern - Photorealistic Telepresence | 2026-10-30 | — | [Apply](https://www.metacareers.com/jobs/1358944629494375) |
-| Amazon | Software Engineer Intern - Machine Learning/Automated Reasoning | 2026-10-30 | — | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) |
-| Snowflake | Product Management Intern | 2026-10-30 | — | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true) |
-| Meta | Research Scientist Intern - Photorealistic Telepresence - PhD | 2026-10-30 | — | [Apply](https://www.metacareers.com/jobs/957720287051540) |
-| HP Inc. | Product Management Intern | 2026-10-30 | — | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358) |
-| Microsoft | Research Intern - Office of Applied Research | 2026-10-30 | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557051409) |
-| Waymo | Research Scientist Intern | 2026-10-30 | — | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8337719) |
-| ByteDance | Research Scientist Intern - Video and Edge - Multimedia Lab | 2026-10-30 | — | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
-| Stripe | Machine Learning Engineer Intern | 2026-10-30 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
-| Stripe | PhD Machine Learning Engineer Intern | 2026-10-30 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
-| Hewlett Packard Enterprise | Software Engineering Intern | 2026-10-30 | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineering-Intern_1214146) |
-| Stripe | Master's Machine Learning Engineer, Intern | 2026-10-30 | — | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
 | Susquehanna | Quantitative Systematic Trading Intern (PhD, Summer 2027) | — | — | [Apply](https://careers.sig.com/jobs/10822) |
 | Google | Software Engineering Intern, BS (Summer 2027) | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/) |
 | Databricks | Product Management Intern (Summer 2027) | — | — | [Apply](https://job-boards.greenhouse.io/databricks/jobs/6883068002) |
@@ -2100,10 +2049,13 @@ _582 role(s) across 74 influential companies._
 | Susquehanna | Quantitative Strategy Developer Intern (Summer 2027, June start) | — | — | [Apply](https://careers.sig.com/jobs/10838) |
 | Susquehanna | Trading System Engineering Intern | — | — | [Apply](https://careers.sig.com/jobs/10837) |
 
-## vanshb03 2027 (805)
+## vanshb03 2027 (785)
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
+| United Imaging | AI Engineer Intern | 2026-12-13 | — | [Apply](https://go.vansh.nyc/1Zg) |
+| Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | 2026-12-13 | — | [Apply](https://go.vansh.nyc/1Zj) |
+| Connelly Partners | Data & Analytics Intern | 2026-12-13 | — | [Apply](https://go.vansh.nyc/1Zo) |
 | Schneider Electric | Security Analyst Intern | 2026-12-12 | — | [Apply](https://go.vansh.nyc/1YU) |
 | Lockheed Martin | Classified Cyber Security Intern | 2026-12-11 | — | [Apply](https://go.vansh.nyc/1Xx) |
 | Komatsu | Robotics Intern | 2026-12-11 | — | [Apply](https://go.vansh.nyc/1Y4) |
@@ -2131,6 +2083,8 @@ _582 role(s) across 74 influential companies._
 | Synopsys | Hardware-Assisted Verification & Agentic AI Intern | 2026-12-10 | — | [Apply](https://go.vansh.nyc/1Xw) |
 | VITALL | Software QA Intern | 2026-12-10 | — | [Apply](https://go.vansh.nyc/1Y0) |
 | Universal Health Services | Information Security Analyst Intern | 2026-12-10 | — | [Apply](https://go.vansh.nyc/1Yf) |
+| Paccar | Vehicle Software and Diagnostics Engineer Intern | 2026-12-10 | — | [Apply](https://go.vansh.nyc/1Z3) |
+| Hyundai Motor Company | ADAS Perception & ML Engineering Intern | 2026-12-10 | — | [Apply](https://go.vansh.nyc/1Z4) |
 | Forward Networks | AI Engineering Intern | 2026-12-09 | — | [Apply](https://go.vansh.nyc/1W0) |
 | Zotec Partners | Information Security Intern | 2026-12-09 | — | [Apply](https://go.vansh.nyc/1W2) |
 | Iridium | Data Engineering Intern | 2026-12-09 | — | [Apply](https://go.vansh.nyc/1W4) |
@@ -2560,7 +2514,6 @@ _582 role(s) across 74 influential companies._
 | Uhaul | Software Development Intern | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1oG) |
 | Toyota Research Institute | Robotics Intern, Teleoperation and Spatial Computing | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1oI) |
 | Viavi Solutions | Digital Hardware Engineering Intern | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1oU) |
-| Persona AI | Humanoid Robotics Software Intern | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1p9) |
 | i3 | Cybersecurity Intern | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1pd) |
 | CAI | Programmer Intern | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1pg) |
 | Illumio | Engineering Intern, SRE | 2026-11-09 | — | [Apply](https://go.vansh.nyc/1pl) |
@@ -2885,32 +2838,8 @@ _582 role(s) across 74 influential companies._
 | ZipRecruiter | Software Engineer Intern | 2026-10-31 | — | [Apply](https://go.vansh.nyc/13A) |
 | Ema | AI Resident Intern | 2026-10-31 | — | [Apply](https://go.vansh.nyc/13C) |
 | 1st Source | Information Security Intern | 2026-10-31 | — | [Apply](https://go.vansh.nyc/192) |
-| NVIDIA | AI Systems Software Engineering Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10o) |
-| MITRE | Trustworthy AI Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10r) |
-| MITRE | Critical Infrastructure Protection Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10s) |
-| MITRE | Data Science and Engineering Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10t) |
-| Amazon | Software Development Engineer Intern, Machine Learning/Automated Reasoning | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10y) |
-| Carnegie Mellon University | Full-Stack Software Development Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10A) |
-| Carnegie Mellon University | Cyber Range Development Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10C) |
-| Salesforce | AI Labs Intern, Emerging Talent | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10J) |
-| GardaWorld | Infrastructure Engineer Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/10Z) |
-| Obsidian Entertainment | Gameplay Engineer Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/119) |
-| Sophinea | Mobile App Developer Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/11a) |
-| Boston Scientific | Software Test Engineer Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/11g) |
-| University of Miami | Data Science & AI Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/11t) |
-| Qualcomm | Camera Systems Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/11v) |
-| Elucid | Software Engineer Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/11w) |
-| Nintendo | Software Engineer Intern, Graphics | 2026-10-30 | — | [Apply](https://go.vansh.nyc/121) |
-| OTTO Engineering | Embedded Software Intern, Communications | 2026-10-30 | — | [Apply](https://go.vansh.nyc/122) |
-| Nintendo | Software Engineer Intern, Performance Tools | 2026-10-30 | — | [Apply](https://go.vansh.nyc/12q) |
-| Virginia Tech Applied Research Corporation | Research Intern, Applied AI & Software Development | 2026-10-30 | — | [Apply](https://go.vansh.nyc/12r) |
-| Students Plus Startups | Vroom Power Software Engineering Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/12s) |
-| GTI Energy | Data Science Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/12t) |
-| Economy Polymers & Chemicals | AI & Business Systems Automation Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/12u) |
-| Intuit | Software Engineering Intern, Full Stack | 2026-10-30 | — | [Apply](https://go.vansh.nyc/17H) |
-| Castelion | Embedded Software Engineer Intern | 2026-10-30 | — | [Apply](https://go.vansh.nyc/1gh) |
 
-## zshah101 (2027 + Fall 2026) (193)
+## zshah101 (2027 + Fall 2026) (183)
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
@@ -2921,7 +2850,6 @@ _582 role(s) across 74 influential companies._
 | Winklevoss Capital | Software Engineering Intern | 2026-12-10 | — | [Apply](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28) |
 | Celonis | Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern | 2026-12-10 | — | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) |
 | Legend Biotech | Translational Data Science Intern | 2026-12-10 | — | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) |
-| Planet | Intern, Software Engineer - Enterprise AI | 2026-12-10 | — | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
 | Bosch | Scalable Firmware Update Systems Intern | 2026-12-09 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) |
 | Woven | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | 2026-12-08 | — | [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) |
 | Amazon | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | 2026-12-08 | — | [Apply](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) |
@@ -3098,15 +3026,6 @@ _582 role(s) across 74 influential companies._
 | Tevora | Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC) | 2026-10-31 | — | [Apply](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c) |
 | Tevora | Cybersecurity Internship Summer 2027 - International Organization for Standardization (ISO) | 2026-10-31 | — | [Apply](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c) |
 | Tevora | Cybersecurity Internship Summer 2027 - Enterprise Risk Management | 2026-10-31 | — | [Apply](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) |
-| Hewlett Packard Enterprise | Software Engineering Intern | 2026-10-30 | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineering-Intern_1214146) |
-| General Motors | 2027 Summer Intern – Research and Development – Vehicle Aerodynamics and Machine Learning | 2026-10-30 | — | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Vehicle-Aerodynamics-and-Machine-Learning_JR-202622746) |
-| Garda Capital Partners | Infrastructure Engineer Intern | 2026-10-30 | — | [Apply](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) |
-| Toyota Research Institute | Accelerated Science Intern, Machine Learning/Agentic AI | 2026-10-30 | — | [Apply](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) |
-| Molina Healthcare | Cybersecurity Internship (Remote) – Summer 2027 (Undergraduate) | 2026-10-30 | — | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040172) |
-| Cmu | Cyber Range Development Intern | 2026-10-30 | — | [Apply](https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291-1) |
-| Ferrovial | Webber - Field Engineer Intern II - Infrastructure Management | 2026-10-30 | — | [Apply](https://ferrovial.wd3.myworkdayjobs.com/ferrovial_career_site/job/Murfreesboro-TN/Webber---Field-Engineer-Intern-II---Infrastructure-Management_JR19990) |
-| Sierra Nevada Corporation | Firmware Engineering Intern | 2026-10-30 | — | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Folsom-CA/Firmware-Engineering-Intern_R0031219) |
-| Astera Labs | SG&A AI Implementation Intern | 2026-10-30 | — | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005) |
 
 ## sndsh404 2027 (53)
 
