@@ -1,9 +1,22 @@
 # 🔥 Priority — Fresh Summer 2027 Roles
 
-_**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
+_**Pulled:** 2026-12-16 06:19 UTC  —  552 role(s) explicitly tagged Summer 2027 and posted within the last 14 days._
 
 | Company | Role | Posted | Applied | Link |
 |---|---|---|---|---|
+| CoBot | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | 2026-12-16 | — | [Apply](https://go.vansh.nyc/226) |
+| CoBot | SWE Intern, Autonomy - Rising Senior | 2026-12-16 | — | [Apply](https://go.vansh.nyc/227) |
+| CoBot | SWE Intern, Autonomy | 2026-12-16 | — | [Apply](https://go.vansh.nyc/228) |
+| CoBot | AI Research Engineer Intern | 2026-12-16 | — | [Apply](https://go.vansh.nyc/229) |
+| Lucid Motors | IT Applications Engineering Intern | 2026-12-16 | — | [Apply](https://go.vansh.nyc/22a) |
+| WPS Health Solutions | Data Analyst Intern | 2026-12-16 | — | [Apply](https://go.vansh.nyc/22g) |
+| Intuitive | Manufacturing Software Engineering Intern | 2026-12-16 | — | [Apply](https://go.vansh.nyc/22h) |
+| onsemi | Semiconductor Device Engineering Intern | 2026-12-16 | — | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
+| Collaborative Robotics | Software Engineer Intern - Agentic Robotics | 2026-12-16 | — | [Apply](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) |
+| Collaborative Robotics | AI Research Engineer Intern | 2026-12-16 | — | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
+| Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | 2026-12-16 | — | [Apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) |
+| Collaborative Robotics | Software Engineer Intern - Autonomy | 2026-12-16 | — | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
+| Intuitive Surgical | Manufacturing Software Engineer Intern | 2026-12-16 | — | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
 | WSP | Data Science Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/213) |
 | Infleqtion | Embedded Systems Intern, Time-Sensitive Networks | 2026-12-15 | — | [Apply](https://go.vansh.nyc/214) |
 | Infleqtion | Software Engineer Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/217) |
@@ -24,6 +37,17 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | Ralliant | AI Product Quality & Innovation Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/21E) |
 | Keysight Technologies | Software Verification Engineering Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/21G) |
 | CoBot | SWE Intern, Platform | 2026-12-15 | — | [Apply](https://go.vansh.nyc/21H) |
+| CACI | Software Development Engineer Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/21W) |
+| Pennsylvania State University | Undergraduate Research Assistant Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/220) |
+| Empire State Realty Trust | AI Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/224) |
+| NVIDIA | Industrial Automation and Simulation Intern, Omniverse Product Management | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22b) |
+| Mouser | Software Development Engineer Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22c) |
+| Mouser | Systems Engineer Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22d) |
+| Catholic Charities Of The Archdiocese | Development Analytics Intern, Fund Development | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22k) |
+| Foot Locker | iOS Mobile Engineering Intern, Technology | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22l) |
+| Foot Locker | GenAI & Automation Intern, Technology | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22m) |
+| CohnReznick | Back-End Developer Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22o) |
+| CohnReznick | Front-End Developer Intern | 2026-12-15 | — | [Apply](https://go.vansh.nyc/22p) |
 | Skydio | Camera Systems Engineering Intern | 2026-12-15 | — | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |
 | Carnival Corporation | Ecommerce Product Intern | 2026-12-15 | — | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | 2026-12-15 | — | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
@@ -39,7 +63,6 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | 2026-12-15 | — | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
 | Siemens | Graduate Research and Software Development Intern - Ops-Sw | 2026-12-15 | — | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) |
 | RFA Engineering | Software Engineer Intern | 2026-12-15 | — | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) |
-| CACI | Software Development/Engineer Intern | 2026-12-15 | — | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | 2026-12-15 | — | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) |
 | Avis Budget Group | Ecommerce Intern | 2026-12-15 | — | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | Motorola Solutions | Software Developer Intern | 2026-12-15 | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) |
@@ -57,6 +80,10 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | CACI | Application Developer Intern | 2026-12-15 | — | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | Tesla | Software Engineer Intern - SI Infrastructure | 2026-12-15 | — | [Apply](https://www.tesla.com/careers/search/job/293013) |
 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | 2026-12-15 | — | [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) |
+| nLIGHT | Electrical Engineering Intern | 2026-12-15 | — | [Apply](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) |
+| NVIDIA | Applied Physics ML Research Intern - Summer 2027 | 2026-12-15 | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) |
+| QTS | Associate Product Owner Intern | 2026-12-15 | — | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) |
+| ASML | Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence | 2026-12-15 | — | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) |
 | Invenergy | Data Engineer Intern, Operations Engineering | 2026-12-14 | — | [Apply](https://go.vansh.nyc/1Zy) |
 | Capital One | Backend Software Engineer Intern, Customer Acquisitions App Experience | 2026-12-14 | — | [Apply](https://go.vansh.nyc/201) |
 | Capital One | Full Stack Software Engineer Intern, Integrated Storefront | 2026-12-14 | — | [Apply](https://go.vansh.nyc/202) |
@@ -87,7 +114,7 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | Intel | Software Engineer Intern | 2026-12-14 | — | [Apply](https://go.vansh.nyc/211) |
 | University of South Florida | Cybersecurity Analyst Student Assistant Intern | 2026-12-14 | — | [Apply](https://go.vansh.nyc/216) |
 | Innovative Defense Technologies | IT Security Engineer Intern | 2026-12-14 | — | [Apply](https://go.vansh.nyc/21i) |
-| sephora.com | eCommerce Engineering Intern | 2026-12-14 | — | [Apply](https://go.vansh.nyc/21k) |
+| Sephora | eCommerce Engineering Intern | 2026-12-14 | — | [Apply](https://go.vansh.nyc/21k) |
 | Northrop Grumman | Software Engineer Intern | 2026-12-14 | — | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) |
 | Tiffany & Co. | Global Retail Client Experience Intern | 2026-12-14 | — | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | Royal Bank of Canada | Technology Intern - Developer | 2026-12-14 | — | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) |
@@ -317,7 +344,6 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | Renesas Electronics | Reliability Stress Lab Engineering Intern | 2026-12-09 | — | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) |
 | Renesas Electronics | Failure Analysis Engineering Intern | 2026-12-09 | — | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909) |
 | Emerson Collective | Data Intern | 2026-12-09 | — | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
-| Redapt | Artificial Intelligence Intern - AI | 2026-12-09 | — | [Apply](https://job-boards.greenhouse.io/redapt/jobs/5507059008) |
 | Forward Networks | Software Engineer Intern - Java - Apps Team | 2026-12-09 | — | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |
 | Forward Networks | Productivity Engineering Intern | 2026-12-09 | — | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | Waymo | Software Engineer Intern - Multiple Teams | 2026-12-09 | — | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8465430) |
@@ -343,6 +369,9 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | T-Mobile | Software Engineering Intern, AI & Data Intelligence | 2026-12-08 | — | [Apply](https://go.vansh.nyc/1Vu) |
 | The Aerospace Corporation | Data Engineer Intern | 2026-12-08 | — | [Apply](https://go.vansh.nyc/1Vz) |
 | Johns Hopkins Applied Physics Laboratory | Security Analyst Intern | 2026-12-08 | — | [Apply](https://go.vansh.nyc/1W5) |
+| Baxter International | Data Science Intern | 2026-12-08 | — | [Apply](https://go.vansh.nyc/221) |
+| GEICO | Software and AI Intern | 2026-12-08 | — | [Apply](https://go.vansh.nyc/222) |
+| Viking Forest Products | Business Analytics Intern, Trading Operations | 2026-12-08 | — | [Apply](https://go.vansh.nyc/223) |
 | Synopsys | R&D Intern - AI-Driven FPGA | 2026-12-08 | — | [Apply](https://synopsys.avature.net/careers/JobDetail/20005) |
 | Smartsheet | Software Engineering Intern - Vsactual | 2026-12-08 | — | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 | Thorlabs | Graduate Software Engineering Scholarship Programme Intern | 2026-12-08 | — | [Apply](https://apply.workable.com/thorlabs/j/B8F04DB426/apply) |
@@ -360,11 +389,9 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | Samsung Research America | Computational Designer Intern - 3D Specialist | 2026-12-08 | — | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
 | Samsung Research America | Computational Designer Intern | 2026-12-08 | — | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
 | Barclays | Customer and Digital Data Scientist Intern | 2026-12-08 | — | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291) |
-| Baxter International | Data Science Intern | 2026-12-08 | — | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) |
 | Tesla | Systems Architecture Engineer Intern - LV Architecture | 2026-12-08 | — | [Apply](https://www.tesla.com/careers/search/job/291573) |
 | Tesla | Audio Electronic Design Engineer Intern | 2026-12-08 | — | [Apply](https://www.tesla.com/careers/search/job/291563) |
 | Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | 2026-12-08 | — | [Apply](https://www.tesla.com/careers/search/job/291577) |
-| Viking Forest Products | Business Analytics Intern - Trading Operations | 2026-12-08 | — | [Apply](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) |
 | Smartsheet | Software Engineering Intern - Knowledge Graph Team | 2026-12-08 | — | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | Tesla | Automated Diagnostics Intern | 2026-12-08 | — | [Apply](https://www.tesla.com/careers/search/job/292511) |
 | Tesla | Firmware Engineer Intern - New Programs Engineering | 2026-12-08 | — | [Apply](https://www.tesla.com/careers/search/job/291785) |
@@ -489,7 +516,6 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | USAFacts | Graduate Research and Data Analyst Intern | 2026-12-04 | — | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
 | Tanium | Product Management Intern | 2026-12-04 | — | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
 | Xometry | Marketing Analytics Intern | 2026-12-04 | — | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
-| TerraPower | AI Developer Intern - Finance | 2026-12-04 | — | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | TerraPower | Digital Twin Developer Intern | 2026-12-04 | — | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
 | Snap | Research Intern | 2026-12-04 | — | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | Applied Materials | Product Line Management Intern | 2026-12-04 | — | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) |
@@ -530,60 +556,6 @@ _**Pulled:** 2026-12-15 23:35 UTC  —  580 role(s) explicitly tagged Summer 202
 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | 2026-12-03 | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) |
 | TE Connectivity | Product Management Intern | 2026-12-03 | — | [Apply](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 | 2026-12-03 | — | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
-| Samsung Semiconductor | AI Storage Systems Engineering Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Oz) |
-| Calpion/Plutus Health | AI Engineering Intern, Python & Agentic AI | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1OS) |
-| ISO New England | Student Intern, Market Analysis Tool | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1OX) |
-| John Deere | Part-Time Student Intern, Data Science and Analytics | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1P0) |
-| TRC Companies | Data Science Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1P1) |
-| Publicis Groupe | Software Engineering Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1P2) |
-| First PREMIER Bank | Software Development Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Ph) |
-| Gd Ais | Network Developer Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Pj) |
-| Eaton | Software Quality Assurance Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Pn) |
-| Eaton | Software Development Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Po) |
-| Ericsson | Cybersecurity Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Pp) |
-| Garmin International | Software Engineer Intern | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1Pt) |
-| NVIDIA | Software Engineer Intern, AI Inference Systems | 2026-12-02 | — | [Apply](https://go.vansh.nyc/1PF) |
-| Intuitive Surgical | Medical Imaging Intern | 2026-12-02 | — | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668289) |
-| Klick | Associate Analyst Intern | 2026-12-02 | — | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
-| Tesla | Hardware Validation Engineer Intern - Optimus | 2026-12-02 | — | [Apply](https://www.tesla.com/careers/search/job/291556) |
-| Klick | Associate Data Solutions Consultant Intern | 2026-12-02 | — | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
-| Tesla | Hardware Validation Engineer Intern | 2026-12-02 | — | [Apply](https://www.tesla.com/careers/search/job/291638) |
-| Tesla | Test Engineer Intern - Vehicle Engineering | 2026-12-02 | — | [Apply](https://www.tesla.com/careers/search/job/291555) |
-| Calico Labs | Machine Learning for Molecule Design Intern | 2026-12-02 | — | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967962002) |
-| Calico Labs | Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern | 2026-12-02 | — | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967959002) |
-| Calico Labs | Machine Learning and Genomics Intern | 2026-12-02 | — | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967953002) |
-| RaceTrac | Operation Data and Analytics Intern | 2026-12-02 | — | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
-| Rivet Industries | Hardware Engineer Intern | 2026-12-02 | — | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
-| M&T Bank | Technology Intern | 2026-12-02 | — | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
-| Bosch Home Comfort | AI Research Intern | 2026-12-02 | — | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) |
-| State Street | Liquidity Product Intern - Liquidity Product Team | 2026-12-02 | — | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) |
-| Synopsys | Computational Mechanics & Meshing Intern | 2026-12-02 | — | [Apply](https://synopsys.avature.net/careers/JobDetail/19909) |
-| AbbVie | Biologics Analytical R&D Intern - Multiple Teams | 2026-12-02 | — | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017189496) |
-| Synopsys | R&D Intern - Hav | 2026-12-02 | — | [Apply](https://synopsys.avature.net/careers/JobDetail/19943) |
-| RTX | Engineer Intern - Agile Software Development | 2026-12-02 | — | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
-| Texas Capital Bank | Technology Intern | 2026-12-02 | — | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
-| Arch Capital Group | Digital Product Management Intern | 2026-12-02 | — | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) |
-| Tesla | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | 2026-12-02 | — | [Apply](https://www.tesla.com/careers/search/job/291570) |
-| Tesla | CAE Engineer Intern - Drive Systems | 2026-12-02 | — | [Apply](https://www.tesla.com/careers/search/job/291767) |
-| Sygaldry Technologies | Quantum Hardware Intern | 2026-12-02 | — | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
-| Helcim | Software Intern | 2026-12-02 | — | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) |
-| Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | 2026-12-02 | — | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
-| Hyundai Motor Company | UX Prototype Intern | 2026-12-02 | — | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors) |
-| Diamond Foundry | Device Engineering Intern | 2026-12-02 | — | [Apply](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply) |
-| GoFundMe | Machine Learning Engineer Intern | 2026-12-02 | — | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
-| Shamrock Foods Company | Data Science Intern - Workforce Intelligence | 2026-12-02 | — | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) |
-| Atlassian | Financial Data Analyst Intern | 2026-12-02 | — | [Apply](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) |
-| Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | 2026-12-02 | — | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
-| Staples | Print & Marketing Services Intern | 2026-12-02 | — | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
-| Tapestry | Data Analyst Intern | 2026-12-02 | — | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
-| Podium | Software Engineer Intern | 2026-12-02 | — | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
-| Philips | MBA Marketing Intern | 2026-12-02 | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) |
-| Roche | Product Definition Intern - Multiple Teams | 2026-12-02 | — | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687) |
-| Samsung Research America | AI Wireless Research Intern | 2026-12-02 | — | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
-| Revelyst | Marketing Analyst Intern | 2026-12-02 | — | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
-| Genentech | Summer Intern - AI for Drug Discovery | 2026-12-02 | — | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) |
-| Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | 2026-12-02 | — | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
-| Emerson Collective | Summer Intern, XQ Institute: Education Programming | 2026-12-02 | — | [Apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) |
 
 ---
 _Auto-generated. Window: 14 days (edit `PRIORITY_DAYS` in `search.py`). See `README.md` for everything._
